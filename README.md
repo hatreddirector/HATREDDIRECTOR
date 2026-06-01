@@ -21,7 +21,7 @@
  　　 ᶜᵒᵐᶠᵒʳᵗ ᵍᵃᵐᵉ.　　　ᵈᵒᵘᵇˡᵉˢ ⁱⁿᵗᵉʳᵃᶜᵗ!
  
   𓊆ྀི۫ ̣̣̥[pt info](https://rentry.co/docsordersinfo) ⸝ [rentry](https://rentry.co/double-whammy)  ༷𓊇ྀི  <br>
- **[prns.ᵖᵃᵍᵉ](https://en.pronouns.page/@D0CT0RM0TH)　[atabook](https://docsorders.atabook.org)**
+ **[prns.ᵖᵃᵍᵉ](https://en.pronouns.page/@D0CT0RM0TH)　[atabook](https://repoman.atabook.org)**
 
 
 
