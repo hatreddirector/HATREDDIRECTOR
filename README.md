@@ -1,27 +1,10 @@
-
 <div align="center">
 
-ᨸ꒰ྀི　　`co`il　ᵒʳ　bell　　ྀིᨯ 
-
-𝄈　　 c*h enc　‿ །| ͜͝ | ͜͝ |།ིྀ　w2i　    𓈒ֵ۫  ❙❘❙ ͏ྀི <br>
-ᶜᵘᵈ & ʰⁱᵈᵉ ᵉⁿᶜᵒᵘʳᵃᵍᵉᵈ　　ʷʰⁱˢᵖᵉʳ ᵗᵒ ⁱⁿᵗᵉʳᵃᶜᵗ
-
-𓎢𓎟𓎟𓎡
-
-𝒢𓍢　any pronouns　𓈒 ༏ིྀ𓏽◞◟ ͜ ◞　`m`inor <br>
-ʰᵉ ˢʰᵉ ᵗʰᵉʸ ᵃⁿʸ. 　　⁻¹³ ᵈⁿⁱ.
+<img src="https://i.postimg.cc/5yf6fp7z/image-2026-08-01-165235545.png" alt="description" width="400">
 
 
+$\color{#d9d9d9}{\textsf{Hai i like.. metalocalypse, postal, repo!to, animal hospital, and my ocs..}}$ <br>
+$\color{#d9d9d9}{\textsf{drools.. my age range is 13-14, proshippers dni..}}$ $\color{#ff000d}{\textsf{metalocalypse fandom INTERACT NOW!!!!}}$
 
-   ૮꒰ྀི´ ˘ `` ꒱ྀི 　𝄈　　 `j`uly 16th ♡　　ᨯ
-
-𓎢𓎟𓎟𓎡
-
-   minesweeper fixation + captain fictionkin. <br>
- 　　 ᶜᵒᵐᶠᵒʳᵗ ᵍᵃᵐᵉ.　　　ᵈᵒᵘᵇˡᵉˢ ⁱⁿᵗᵉʳᵃᶜᵗ!
- 
-  𓊆ྀི۫ ̣̣̥[pt info](https://rentry.co/docsordersinfo) ⸝ [rentry](https://rentry.co/double-whammy)  ༷𓊇ྀི  <br>
- **[prns.ᵖᵃᵍᵉ](https://en.pronouns.page/@D0CT0RM0TH)　[atabook](https://repoman.atabook.org)**
-
-
+<img src="https://github.com/user-attachments/assets/910c4bd0-c6f0-4b3b-8fa2-25c5d5facf53" alt="Alt Text">
 
