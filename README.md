@@ -8,5 +8,5 @@
 <details>
 <summary> 𝓪wards　.</summary>
 
-[@pt-everypony](pt-everypony) , [@THE-TEMPIST](THE-TEMPIST)
+[@pt-everypony](https://github.com/pt-everypony) , [@THE-TEMPIST](https://github.com/THE-TEMPIST)
 </details>
