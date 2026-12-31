@@ -4,3 +4,9 @@
 
 　maverick　｡　　14　years　old　 <br>
 [straw](urlhere)　　𓈒ּ♱ 　　[ata](https://hatreddirector.atabook.org)
+
+<details>
+<summary> awards　.</summary>
+
+@pt-everypony , @THE-TEMPIST
+</details>
