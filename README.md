@@ -6,7 +6,7 @@
 [straw](urlhere)　　𓈒ּ♱ 　　[ata](https://hatreddirector.atabook.org)
 
 <details>
-<summary> awards　.</summary>
+<summary> 𝓪wards　.</summary>
 
 @pt-everypony , @THE-TEMPIST
 </details>
