@@ -1,9 +1,6 @@
 <div align="center">
 
-<img width="190" height="250" alt="image" src="https://files.catbox.moe/mmu1qt.png"/>
+<img src="https://files.catbox.moe/y2t26t.png" width="350" />
 
- 
- maverick　/ izuku ,　　14　years 　old . <br>
-izuku midoriya　mediakin　　shota aizawa　hvykin　<br>
-###### work in progress. ( THIS INCLUDES LINKS.. ^_^; ) <br>
+　maverick　｡　　14　years　old　 <br>
 [straw](urlhere)　　𓈒ּ♱ 　　[ata](https://hatreddirector.atabook.org)
